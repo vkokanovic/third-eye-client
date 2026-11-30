@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter,'Segoe UI',system-ui,sans-serif">
+<style>
+text{fill:#e8eaf0;font-size:13px}
+.h1{font-size:20px;font-weight:700}
+.h2{font-size:14px;font-weight:600}
+.l{font-size:12px;fill:#9aa1b2}
+.c{font-size:11px;fill:#6f7687}
+.k{font-size:10px;font-weight:700;letter-spacing:1px;fill:#9aa1b2}
+.card{fill:#1a1d25;stroke:#2a2e38}
+.on{fill:#0b1220;font-weight:600}
+.th{fill:#123a5a}
+</style>
+<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c5a86"/><stop offset="1" stop-color="#081a2c"/></linearGradient></defs>
+<rect width="1280" height="800" fill="#12141a"/>
+
+<!-- top bar -->
+<rect width="1280" height="52" fill="#181b22"/><rect y="51" width="1280" height="1" fill="#2a2e38"/>
+<g transform="translate(16,10)">
+<path transform="translate(9,0)" d="M14 0v7a7 7 0 1 1-7-7z" fill="#6dbbff"/>
+<path transform="translate(0,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#c87dfa"/>
+<path transform="translate(17,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#ff4d6d"/>
+</g>
+<text x="62" y="31" class="h2">Media</text>
+<rect x="1192" y="10" width="32" height="32" rx="6" fill="#23262f"/>
+<g fill="#c7ccd6"><rect x="1201" y="19" width="6" height="6" rx="1"/><rect x="1210" y="19" width="6" height="6" rx="1"/><rect x="1201" y="28" width="6" height="6" rx="1"/><rect x="1210" y="28" width="6" height="6" rx="1"/></g>
+<circle cx="1248" cy="26" r="15.5" fill="#1d3044" stroke="#6dbbff"/><text x="1248" y="31" text-anchor="middle" font-weight="700">V</text>
+
+<!-- list column -->
+<rect x="0" y="52" width="420" height="748" fill="#161920"/><rect x="420" y="52" width="1" height="748" fill="#2a2e38"/>
+<text x="20" y="90" class="h1">Media</text>
+<rect x="20" y="106" width="150" height="32" rx="6" fill="#6dbbff"/><text x="95" y="127" text-anchor="middle" class="on">↻ Refresh from ROV</text>
+<rect x="180" y="106" width="140" height="32" rx="6" fill="none" stroke="#333846"/><text x="250" y="127" text-anchor="middle">Open local folder</text>
+<rect x="0" y="152" width="420" height="1" fill="#2a2e38"/>
+
+<rect x="0" y="153" width="420" height="72" fill="#1f2330"/><rect x="0" y="153" width="3" height="72" fill="#c87dfa"/>
+<rect class="th" x="20" y="165" width="76" height="48" rx="4"/>
+<text x="110" y="184" font-weight="600">IMG_20261128_101422.jpg</text><text x="110" y="204" class="l">28 Nov 2026 10:14 · 793 KB · 12.4 m</text>
+<rect x="0" y="225" width="420" height="1" fill="#2a2e38"/>
+
+<rect class="th" x="20" y="238" width="76" height="48" rx="4"/><path d="M52 252v20l16-10z" fill="#e8eaf0"/>
+<text x="110" y="257" font-weight="600">VID_20261128_100903.mp4</text><text x="110" y="277" class="l">28 Nov 2026 10:09 · 48 MB · 02:31</text>
+<rect x="0" y="298" width="420" height="1" fill="#2a2e38"/>
+
+<rect class="th" x="20" y="311" width="76" height="48" rx="4"/>
+<text x="110" y="330" font-weight="600">IMG_20261128_100511.jpg</text><text x="110" y="350" class="l">28 Nov 2026 10:05 · 811 KB · 9.8 m</text>
+<rect x="0" y="371" width="420" height="1" fill="#2a2e38"/>
+
+<rect class="th" x="20" y="384" width="76" height="48" rx="4"/>
+<text x="110" y="403" font-weight="600">IMG_20261127_164250.jpg</text><text x="110" y="423" class="l">27 Nov 2026 16:42 · 765 KB · 6.1 m</text>
+<rect x="0" y="444" width="420" height="1" fill="#2a2e38"/>
+
+<rect class="th" x="20" y="457" width="76" height="48" rx="4"/><path d="M52 471v20l16-10z" fill="#e8eaf0"/>
+<text x="110" y="476" font-weight="600">VID_20261127_163015.mp4</text><text x="110" y="496" class="l">27 Nov 2026 16:30 · 112 MB · 05:48</text>
+<rect x="0" y="517" width="420" height="1" fill="#2a2e38"/>
+<text x="20" y="780" class="c">5 items · 162 MB on this computer</text>
+
+<!-- detail column -->
+<rect x="444" y="76" width="812" height="400" rx="10" fill="url(#sea)"/>
+<path d="M444 420C600 380 760 440 940 400S1180 410 1256 390V466a10 10 0 0 1-10 10H454a10 10 0 0 1-10-10z" fill="#07182a"/>
+<text x="444" y="508" class="h2">IMG_20261128_101422.jpg</text>
+<text x="444" y="528" class="l">793 KB • image/jpeg • 1920×1080</text>
+
+<text x="444" y="566" class="k">CAPTURE TELEMETRY</text>
+<g>
+<rect class="card" x="444" y="578" width="126" height="64" rx="8"/><text x="458" y="600" class="k">DEPTH</text><text x="458" y="626" font-weight="700" style="font-size:16px">12.4 m</text>
+<rect class="card" x="581" y="578" width="126" height="64" rx="8"/><text x="595" y="600" class="k">TEMP</text><text x="595" y="626" font-weight="700" style="font-size:16px">17.2 °C</text>
+<rect class="card" x="718" y="578" width="126" height="64" rx="8"/><text x="732" y="600" class="k">HDG</text><text x="732" y="626" font-weight="700" style="font-size:16px">214°</text>
+<rect class="card" x="855" y="578" width="126" height="64" rx="8"/><text x="869" y="600" class="k">ATT</text><text x="869" y="626" font-weight="700" style="font-size:16px">−2° / 1°</text>
+<rect class="card" x="992" y="578" width="126" height="64" rx="8"/><text x="1006" y="600" class="k">POS</text><text x="1006" y="620" style="font-size:12px;font-weight:700">42.9231 N</text><text x="1006" y="634" style="font-size:12px;font-weight:700">17.1702 E</text>
+<rect class="card" x="1129" y="578" width="127" height="64" rx="8"/><text x="1143" y="600" class="k">BAT</text><text x="1143" y="626" font-weight="700" style="font-size:16px">78 %</text>
+</g>
+
+<!-- actions -->
+<rect x="420" y="736" width="860" height="64" fill="#181b22"/><rect x="420" y="736" width="860" height="1" fill="#2a2e38"/>
+<rect x="444" y="751" width="100" height="34" rx="6" fill="none" stroke="#ff4d6d"/><text x="494" y="773" text-anchor="middle" style="fill:#ff4d6d">Delete</text>
+<rect x="916" y="751" width="100" height="34" rx="6" fill="none" stroke="#333846"/><text x="966" y="773" text-anchor="middle">▶ Stream</text>
+<rect x="1028" y="751" width="124" height="34" rx="6" fill="none" stroke="#333846"/><text x="1090" y="773" text-anchor="middle">+ Telemetry</text>
+<rect x="1164" y="751" width="92" height="34" rx="6" fill="#6dbbff"/><text x="1210" y="773" text-anchor="middle" class="on">Open</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter,'Segoe UI',system-ui,sans-serif">
+<style>
+text{fill:#e8eaf0;font-size:13px}
+.l{font-size:12px;fill:#9aa1b2}
+.k{font-size:10px;font-weight:700;letter-spacing:1px;fill:#9aa1b2}
+.pan{fill:#0f1420;fill-opacity:.9;stroke:#2a3346}
+</style>
+<rect width="1280" height="800" fill="#0d1b2a"/>
+<!-- map placeholder: land, grid, depth contours -->
+<g stroke="#16283b" stroke-width="1"><path d="M0 200H1280M0 400H1280M0 600H1280M256 0V800M512 0V800M768 0V800M1024 0V800"/></g>
+<path d="M0 0H520C480 90 380 120 300 190S120 280 0 300z" fill="#1a2533" stroke="#2c3d52"/>
+<path d="M760 800C800 690 900 650 1010 600S1200 520 1280 430V800z" fill="#1a2533" stroke="#2c3d52"/>
+<path d="M620 250c50-30 130-20 150 20s-30 80-90 80-110-60-60-100z" fill="#1a2533" stroke="#2c3d52"/>
+<g fill="none" stroke="#17304a"><path d="M0 360C160 340 360 250 560 60"/><path d="M700 800C760 640 900 590 1280 370"/></g>
+<text x="150" y="130" class="l" style="fill:#5d7088">Korčula</text><text x="1080" y="700" class="l" style="fill:#5d7088">Pelješac</text>
+
+<!-- track, vessel, ROV -->
+<path d="M420 560C470 520 520 500 560 470S640 440 690 450" fill="none" stroke="#c87dfa" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="420" cy="560" r="22" fill="#6dbbff" fill-opacity=".18"/><circle cx="420" cy="560" r="8" fill="#6dbbff" stroke="#fff" stroke-width="2"/>
+<text x="420" y="600" text-anchor="middle" class="k" style="fill:#6dbbff">VESSEL</text>
+<path d="M690 436l10 24h-20z" fill="#ff4d6d" stroke="#fff" stroke-width="2"/>
+<text x="690" y="482" text-anchor="middle" class="k" style="fill:#ff4d6d">ROV · 12.4 m</text>
+
+<!-- floating top bar -->
+<g transform="translate(16,10)">
+<path transform="translate(9,0)" d="M14 0v7a7 7 0 1 1-7-7z" fill="#6dbbff"/>
+<path transform="translate(0,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#c87dfa"/>
+<path transform="translate(17,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#ff4d6d"/>
+</g>
+<rect class="pan" x="1192" y="10" width="32" height="32" rx="6"/>
+<g fill="#c7ccd6"><rect x="1201" y="19" width="6" height="6" rx="1"/><rect x="1210" y="19" width="6" height="6" rx="1"/><rect x="1201" y="28" width="6" height="6" rx="1"/><rect x="1210" y="28" width="6" height="6" rx="1"/></g>
+<circle cx="1248" cy="26" r="15.5" fill="#1d3044" stroke="#6dbbff"/><text x="1248" y="31" text-anchor="middle" font-weight="700">V</text>
+
+<!-- GPS badge -->
+<rect class="pan" x="16" y="60" width="236" height="56" rx="10"/>
+<circle cx="36" cy="80" r="4" fill="#3ddc97"/><text x="48" y="84" class="k" style="fill:#e8eaf0">GPS · NMEA</text>
+<text x="32" y="104" class="l">9 satellites · fix 2 s ago</text>
+
+<!-- zoom and locate -->
+<rect class="pan" x="1228" y="640" width="36" height="110" rx="8"/>
+<text x="1246" y="667" text-anchor="middle" style="font-size:18px">+</text>
+<rect x="1234" y="676" width="24" height="1" fill="#2a3346"/>
+<text x="1246" y="703" text-anchor="middle" style="font-size:18px">−</text>
+<rect x="1234" y="713" width="24" height="1" fill="#2a3346"/>
+<circle cx="1246" cy="732" r="7" fill="none" stroke="#6dbbff" stroke-width="2"/><circle cx="1246" cy="732" r="2.5" fill="#6dbbff"/>
+
+<!-- scale bar and attribution -->
+<rect x="16" y="772" width="120" height="3" fill="#e8eaf0"/><rect x="16" y="764" width="2" height="11" fill="#e8eaf0"/><rect x="134" y="764" width="2" height="11" fill="#e8eaf0"/>
+<text x="76" y="760" text-anchor="middle" class="l" style="fill:#e8eaf0">200 m</text>
+<text x="1264" y="786" text-anchor="end" style="font-size:10px;fill:#5d7088">© OpenStreetMap contributors · offline tiles 412 MB</text>
+</svg>

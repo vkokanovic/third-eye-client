@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter,'Segoe UI',system-ui,sans-serif">
+<style>
+text{fill:#e8eaf0;font-size:13px}
+.h2{font-size:14px;font-weight:600}
+.l{font-size:12px;fill:#9aa1b2}
+.k{font-size:10px;font-weight:700;letter-spacing:1px;fill:#9aa1b2}
+.v{font-size:20px;font-weight:700}
+.pan{fill:#0f1420;fill-opacity:.86;stroke:#2a3346}
+</style>
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c5a86"/><stop offset=".55" stop-color="#0f3554"/><stop offset="1" stop-color="#081a2c"/></linearGradient>
+</defs>
+<rect width="1280" height="800" fill="url(#sea)"/>
+<!-- video placeholder scenery -->
+<path d="M0 640 C200 590 330 660 520 630 S860 580 1040 640 1280 610 1280 610V800H0z" fill="#0a2136"/>
+<path d="M0 700 C260 660 420 730 700 690 S1100 700 1280 670V800H0z" fill="#07182a"/>
+<g fill="#ffffff" fill-opacity=".08"><circle cx="300" cy="240" r="5"/><circle cx="318" cy="200" r="3"/><circle cx="820" cy="330" r="6"/><circle cx="842" cy="290" r="3"/><circle cx="640" cy="160" r="4"/></g>
+<text x="640" y="400" text-anchor="middle" style="fill:#ffffff;fill-opacity:.25;font-size:14px">live RTSP video</text>
+
+<!-- floating top bar -->
+<g transform="translate(16,10)">
+<path transform="translate(9,0)" d="M14 0v7a7 7 0 1 1-7-7z" fill="#6dbbff"/>
+<path transform="translate(0,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#c87dfa"/>
+<path transform="translate(17,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#ff4d6d"/>
+</g>
+<rect class="pan" x="1192" y="10" width="32" height="32" rx="6"/>
+<g fill="#c7ccd6"><rect x="1201" y="19" width="6" height="6" rx="1"/><rect x="1210" y="19" width="6" height="6" rx="1"/><rect x="1201" y="28" width="6" height="6" rx="1"/><rect x="1210" y="28" width="6" height="6" rx="1"/></g>
+<circle cx="1248" cy="26" r="15.5" fill="#1d3044" stroke="#6dbbff"/><text x="1248" y="31" text-anchor="middle" font-weight="700">V</text>
+
+<!-- device panel -->
+<rect class="pan" x="16" y="60" width="250" height="100" rx="10"/>
+<text x="32" y="82" class="k">DEVICE</text>
+<text x="32" y="104" class="h2">Lumbarda</text>
+<rect x="200" y="72" width="50" height="20" rx="10" fill="#ff4d6d"/><circle cx="212" cy="82" r="3" fill="#fff"/><text x="231" y="86" text-anchor="middle" style="fill:#fff;font-size:10px;font-weight:700;letter-spacing:1px">LIVE</text>
+<rect x="32" y="118" width="218" height="30" rx="6" fill="none" stroke="#3a4560"/><text x="141" y="138" text-anchor="middle" class="l" style="fill:#c7ccd6">↻ Recalibrate ROV network</text>
+
+<!-- status pills -->
+<g>
+<rect class="pan" x="950" y="60" width="96" height="30" rx="15"/><circle cx="968" cy="75" r="4" fill="#3ddc97"/><text x="980" y="79" class="k" style="fill:#e8eaf0">STREAM</text>
+<rect class="pan" x="1056" y="60" width="82" height="30" rx="15"/><circle cx="1074" cy="75" r="4" fill="#3ddc97"/><text x="1086" y="79" class="k" style="fill:#e8eaf0">DATA</text>
+<rect class="pan" x="1148" y="60" width="116" height="30" rx="15"/><circle cx="1166" cy="75" r="4" fill="#ff4d6d"/><text x="1178" y="79" class="k" style="fill:#e8eaf0">GPS · NO FIX</text>
+</g>
+
+<!-- capture button -->
+<circle cx="1220" cy="400" r="30" fill="#0f1420" fill-opacity=".86" stroke="#ffffff" stroke-width="2"/><circle cx="1220" cy="400" r="22" fill="#ff4d6d"/>
+<text x="1220" y="452" text-anchor="middle" class="k" style="fill:#e8eaf0">CAPTURE</text>
+
+<!-- telemetry strip -->
+<g>
+<rect class="pan" x="16" y="712" width="198" height="72" rx="10"/><text x="32" y="736" class="k">DEPTH</text><text x="32" y="766" class="v">12.4 <tspan class="l">m</tspan></text>
+<rect class="pan" x="226" y="712" width="198" height="72" rx="10"/><text x="242" y="736" class="k">TEMP</text><text x="242" y="766" class="v">17.2 <tspan class="l">°C</tspan></text>
+<rect class="pan" x="436" y="712" width="198" height="72" rx="10"/><text x="452" y="736" class="k">HDG</text><text x="452" y="766" class="v">214°</text>
+<rect class="pan" x="646" y="712" width="198" height="72" rx="10"/><text x="662" y="736" class="k">ATT</text><text x="662" y="766" class="v">−2° <tspan class="l">pitch</tspan> 1° <tspan class="l">roll</tspan></text>
+<rect class="pan" x="856" y="712" width="198" height="72" rx="10"/><text x="872" y="736" class="k">POS</text><text x="872" y="762" style="font-size:14px;font-weight:700">42.9231 N</text><text x="964" y="762" style="font-size:14px;font-weight:700">17.1702 E</text>
+<rect class="pan" x="1066" y="712" width="198" height="72" rx="10"/><text x="1082" y="736" class="k">BAT</text><text x="1082" y="766" class="v">78 <tspan class="l">%</tspan></text>
+<rect x="1160" y="752" width="88" height="8" rx="4" fill="#2a3346"/><rect x="1160" y="752" width="69" height="8" rx="4" fill="#6dbbff"/>
+</g>
+</svg>

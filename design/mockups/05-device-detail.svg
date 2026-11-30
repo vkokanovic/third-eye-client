@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" font-family="Inter,'Segoe UI',system-ui,sans-serif">
+<style>
+text{fill:#e8eaf0;font-size:13px}
+.h1{font-size:20px;font-weight:700}
+.h2{font-size:14px;font-weight:600}
+.l{font-size:12px;fill:#9aa1b2}
+.c{font-size:11px;fill:#6f7687}
+.k{font-size:10px;font-weight:700;letter-spacing:1px;fill:#9aa1b2}
+.p{fill:#5d6474}
+.card{fill:#1a1d25;stroke:#2a2e38}
+.in{fill:#12141a;stroke:#333846}
+.on{fill:#0b1220;font-weight:600}
+</style>
+<rect width="1280" height="860" fill="#12141a"/>
+
+<!-- top bar -->
+<rect width="1280" height="52" fill="#181b22"/><rect y="51" width="1280" height="1" fill="#2a2e38"/>
+<g transform="translate(16,10)">
+<path transform="translate(9,0)" d="M14 0v7a7 7 0 1 1-7-7z" fill="#6dbbff"/>
+<path transform="translate(0,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#c87dfa"/>
+<path transform="translate(17,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#ff4d6d"/>
+</g>
+<text x="62" y="31" class="h2">Devices</text>
+<rect x="1192" y="10" width="32" height="32" rx="6" fill="#23262f"/>
+<g fill="#c7ccd6"><rect x="1201" y="19" width="6" height="6" rx="1"/><rect x="1210" y="19" width="6" height="6" rx="1"/><rect x="1201" y="28" width="6" height="6" rx="1"/><rect x="1210" y="28" width="6" height="6" rx="1"/></g>
+<circle cx="1248" cy="26" r="15.5" fill="#1d3044" stroke="#6dbbff"/><text x="1248" y="31" text-anchor="middle" font-weight="700">V</text>
+
+<!-- page header -->
+<text x="200" y="80" style="fill:#6dbbff;font-size:12px">← Back to Devices</text>
+<text x="200" y="112" class="h1">Lumbarda</text>
+<rect x="300" y="96" width="62" height="20" rx="10" fill="#2c2140" stroke="#c87dfa"/><text x="331" y="110" text-anchor="middle" style="fill:#c87dfa;font-size:10px;font-weight:700;letter-spacing:1px">ACTIVE</text>
+<text x="1080" y="110" text-anchor="end" class="c">Created 12 Mar 2026 · Updated 28 Nov 2026</text>
+
+<!-- Identity -->
+<rect class="card" x="200" y="130" width="880" height="104" rx="10"/>
+<text x="220" y="156" class="h2">Identity</text>
+<text x="220" y="180" class="l">Name</text>
+<rect class="in" x="220" y="188" width="269" height="34" rx="6" style="stroke:#6dbbff"/><text x="230" y="210">Lumbarda</text>
+<text x="505" y="180" class="l">Category</text><text x="505" y="210" style="fill:#c7ccd6">ROV</text>
+<text x="790" y="180" class="l">Type</text><text x="790" y="210" style="fill:#c7ccd6">ChasingM2S</text>
+
+<!-- Network -->
+<rect class="card" x="200" y="246" width="880" height="104" rx="10"/>
+<text x="220" y="272" class="h2">Network</text>
+<text x="220" y="296" class="l">ROV host / IP</text>
+<rect class="in" x="220" y="304" width="269" height="34" rx="6"/><text x="230" y="326">192.168.1.88</text>
+<text x="505" y="296" class="l">HTTP API port <tspan class="c">optional</tspan></text>
+<rect class="in" x="505" y="304" width="269" height="34" rx="6"/><text x="515" y="326" class="p">default: 80</text>
+<text x="790" y="312" class="c">Saved to the server and cached locally,</text>
+<text x="790" y="328" class="c">so it keeps working offshore.</text>
+
+<!-- Video -->
+<rect class="card" x="200" y="362" width="880" height="166" rx="10"/>
+<text x="220" y="388" class="h2">Video (RTSP)</text>
+<text x="220" y="412" class="l">Username</text>
+<rect class="in" x="220" y="420" width="269" height="34" rx="6"/><text x="230" y="442">admin</text>
+<text x="505" y="412" class="l">Password</text>
+<rect class="in" x="505" y="420" width="269" height="34" rx="6"/><text x="515" y="442">••••••••</text>
+<text x="790" y="412" class="l">Port</text>
+<rect class="in" x="790" y="420" width="270" height="34" rx="6"/><text x="800" y="442">8554</text>
+<text x="220" y="474" class="l">Transport</text>
+<rect class="in" x="220" y="482" width="198" height="34" rx="6"/><rect x="222" y="484" width="97" height="30" rx="5" fill="#6dbbff"/>
+<text x="270" y="504" text-anchor="middle" class="on">TCP</text><text x="368" y="504" text-anchor="middle" class="l">UDP</text>
+<text x="434" y="474" class="l">Reconnect backoff (ms)</text>
+<rect class="in" x="434" y="482" width="198" height="34" rx="6"/><text x="444" y="504">1000</text>
+<text x="648" y="474" class="l">Camera channel <tspan class="c">optional</tspan></text>
+<rect class="in" x="648" y="482" width="198" height="34" rx="6"/><text x="658" y="504" class="p">optional</text>
+<text x="862" y="474" class="l">Stream profile <tspan class="c">0 main · 1 sub</tspan></text>
+<rect class="in" x="862" y="482" width="198" height="34" rx="6"/><text x="872" y="504" class="p">optional</text>
+
+<!-- Telemetry -->
+<rect class="card" x="200" y="540" width="880" height="104" rx="10"/>
+<text x="220" y="566" class="h2">Telemetry</text>
+<text x="220" y="590" class="l">UDP port</text>
+<rect class="in" x="220" y="598" width="269" height="34" rx="6"/><text x="230" y="620">8500</text>
+<text x="505" y="590" class="l">Expected packet id</text>
+<rect class="in" x="505" y="598" width="269" height="34" rx="6"/><text x="515" y="620">1</text>
+<text x="790" y="590" class="l">Expected packet type</text>
+<rect class="in" x="790" y="598" width="270" height="34" rx="6"/><text x="800" y="620">2</text>
+
+<!-- Timeouts and capture -->
+<rect class="card" x="200" y="656" width="880" height="104" rx="10"/>
+<text x="220" y="682" class="h2">Timeouts and capture</text>
+<text x="220" y="706" class="l">HTTP connect timeout (ms)</text>
+<rect class="in" x="220" y="714" width="198" height="34" rx="6"/><text x="230" y="736">3000</text>
+<text x="434" y="706" class="l">HTTP request timeout (ms)</text>
+<rect class="in" x="434" y="714" width="198" height="34" rx="6"/><text x="444" y="736">5000</text>
+<text x="648" y="706" class="l">Capture burst count</text>
+<rect class="in" x="648" y="714" width="198" height="34" rx="6"/><text x="658" y="736">3</text>
+<text x="862" y="706" class="l">Capture format</text>
+<rect class="in" x="862" y="714" width="198" height="34" rx="6"/><rect x="864" y="716" width="97" height="30" rx="5" fill="#6dbbff"/>
+<text x="912" y="736" text-anchor="middle" class="on">JPEG</text><text x="1010" y="736" text-anchor="middle" class="l">PNG</text>
+
+<!-- fixed action bar -->
+<rect y="796" width="1280" height="64" fill="#181b22"/><rect y="796" width="1280" height="1" fill="#2a2e38"/>
+<rect x="200" y="811" width="130" height="34" rx="6" fill="none" stroke="#ff4d6d"/><text x="265" y="833" text-anchor="middle" style="fill:#ff4d6d">Delete Device</text>
+<rect x="716" y="811" width="110" height="34" rx="6" fill="none" stroke="#333846"/><text x="771" y="833" text-anchor="middle">▶ Go Live</text>
+<rect x="838" y="811" width="130" height="34" rx="6" fill="#2c2140" stroke="#c87dfa"/><text x="903" y="833" text-anchor="middle" style="fill:#c87dfa">✓ Active device</text>
+<rect x="980" y="811" width="100" height="34" rx="6" fill="#6dbbff"/><text x="1030" y="833" text-anchor="middle" class="on">Save</text>
+</svg>

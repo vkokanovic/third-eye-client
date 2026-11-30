@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" font-family="Inter,'Segoe UI',system-ui,sans-serif">
+<style>
+text{fill:#e8eaf0;font-size:13px}
+.h1{font-size:20px;font-weight:700}
+.h2{font-size:14px;font-weight:600}
+.l{font-size:12px;fill:#9aa1b2}
+.c{font-size:11px;fill:#6f7687}
+.k{font-size:10px;font-weight:700;letter-spacing:1px;fill:#9aa1b2}
+.p{fill:#5d6474}
+.card{fill:#1a1d25;stroke:#2a2e38}
+.in{fill:#12141a;stroke:#333846}
+.on{fill:#0b1220;font-weight:600}
+</style>
+<rect width="1280" height="860" fill="#12141a"/>
+
+<!-- top bar -->
+<rect width="1280" height="52" fill="#181b22"/><rect y="51" width="1280" height="1" fill="#2a2e38"/>
+<g transform="translate(16,10)">
+<path transform="translate(9,0)" d="M14 0v7a7 7 0 1 1-7-7z" fill="#6dbbff"/>
+<path transform="translate(0,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#c87dfa"/>
+<path transform="translate(17,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#ff4d6d"/>
+</g>
+<text x="62" y="31" class="h2">Profile</text>
+<rect x="1192" y="10" width="32" height="32" rx="6" fill="#23262f"/>
+<g fill="#c7ccd6"><rect x="1201" y="19" width="6" height="6" rx="1"/><rect x="1210" y="19" width="6" height="6" rx="1"/><rect x="1201" y="28" width="6" height="6" rx="1"/><rect x="1210" y="28" width="6" height="6" rx="1"/></g>
+<circle cx="1248" cy="26" r="15.5" fill="#23262f" stroke="#55585f"/><text x="1248" y="31" text-anchor="middle" font-weight="700">?</text>
+
+<!-- section nav -->
+<text x="120" y="96" class="h1">Profile</text>
+<rect x="120" y="116" width="200" height="34" rx="6" fill="#1f2330"/><rect x="120" y="116" width="3" height="34" fill="#c87dfa"/><text x="136" y="138" font-weight="600">Account</text>
+<text x="136" y="174" class="l" style="font-size:13px">Server</text>
+<text x="136" y="210" class="l" style="font-size:13px">Video and ROV</text>
+<text x="136" y="246" class="l" style="font-size:13px">Offline map tiles</text>
+<text x="136" y="282" class="l" style="font-size:13px">Application updates</text>
+<text x="136" y="318" class="l" style="font-size:13px">ROV network</text>
+
+<!-- Account: sign in -->
+<rect class="card" x="344" y="76" width="816" height="150" rx="10"/>
+<text x="364" y="102" class="h2">Account</text>
+<text x="364" y="122" class="c">Sign in to sync media and upload status. Everything else works offline.</text>
+<text x="364" y="150" class="l">Email</text>
+<rect class="in" x="364" y="158" width="300" height="34" rx="6" style="stroke:#6dbbff"/><text x="374" y="180" class="p">you@example.com</text>
+<text x="680" y="150" class="l">Password</text>
+<rect class="in" x="680" y="158" width="300" height="34" rx="6"/><text x="690" y="180" class="p">••••••••</text>
+<rect x="996" y="158" width="144" height="34" rx="6" fill="#6dbbff"/><text x="1068" y="180" text-anchor="middle" class="on">Sign In</text>
+<text x="364" y="212" style="fill:#ff4d6d;font-size:11px">Errors appear here, under the field they belong to.</text>
+
+<!-- Server -->
+<rect class="card" x="344" y="238" width="816" height="110" rx="10"/>
+<text x="364" y="264" class="h2">Server</text>
+<text x="364" y="288" class="l">Server URL</text>
+<rect class="in" x="364" y="296" width="616" height="34" rx="6" fill-opacity=".5"/><text x="374" y="318" class="l" style="font-size:13px">https://third-eye.marshalling.eu</text>
+<rect x="996" y="303" width="36" height="20" rx="10" fill="#6dbbff"/><circle cx="1022" cy="313" r="8" fill="#fff"/><text x="1042" y="317" class="l">Use default</text>
+
+<!-- Video and ROV -->
+<rect class="card" x="344" y="360" width="816" height="232" rx="10"/>
+<text x="364" y="386" class="h2">Video and ROV</text>
+<text x="364" y="406" class="c">RTSP URLs and the ROV HTTP endpoint used by Live Stream and the API actions.</text>
+<text x="364" y="434" class="l">Test RTSP URL</text>
+<rect class="in" x="364" y="442" width="616" height="34" rx="6"/><text x="374" y="464">rtsp://192.168.1.20:8554/test</text>
+<rect x="996" y="449" width="36" height="20" rx="10" fill="#333846"/><circle cx="1006" cy="459" r="8" fill="#9aa1b2"/><text x="1042" y="463" class="l">Use default</text>
+<text x="364" y="496" class="l">ROV RTSP URL</text>
+<rect class="in" x="364" y="504" width="300" height="34" rx="6" fill-opacity=".5"/><text x="374" y="526" class="l" style="font-size:13px">rtsp://192.168.1.88:8554/…</text>
+<text x="680" y="496" class="l">ROV HTTP API URL</text>
+<rect class="in" x="680" y="504" width="300" height="34" rx="6" fill-opacity=".5"/><text x="690" y="526" class="l" style="font-size:13px">http://192.168.1.88</text>
+<rect x="996" y="511" width="36" height="20" rx="10" fill="#6dbbff"/><circle cx="1022" cy="521" r="8" fill="#fff"/><text x="1042" y="525" class="l">Use defaults</text>
+<text x="364" y="558" class="l">Telemetry UDP port</text>
+<rect class="in" x="500" y="548" width="100" height="30" rx="6" fill-opacity=".5"/><text x="510" y="568" class="l" style="font-size:13px">8500</text>
+<rect x="616" y="553" width="36" height="20" rx="10" fill="#6dbbff"/><circle cx="642" cy="563" r="8" fill="#fff"/><text x="662" y="567" class="l">Use default and bind to the ROV API host</text>
+
+<!-- Offline map tiles -->
+<rect class="card" x="344" y="604" width="816" height="150" rx="10"/>
+<text x="364" y="630" class="h2">Offline map tiles</text>
+<text x="364" y="650" class="c">Tiles are saved as you browse and served from disk when there is no internet.</text>
+<rect x="364" y="668" width="36" height="20" rx="10" fill="#6dbbff"/><circle cx="390" cy="678" r="8" fill="#fff"/><text x="410" y="682">Save map tiles for offline use</text>
+<text x="680" y="682" class="l">Max cache size (MB)</text>
+<rect class="in" x="810" y="664" width="100" height="30" rx="6"/><text x="820" y="684">1024</text>
+<text x="364" y="718" class="l">On disk: 412 MB of 1024 MB</text>
+<rect x="364" y="728" width="776" height="8" rx="4" fill="#2a2e38"/><rect x="364" y="728" width="312" height="8" rx="4" fill="#6dbbff"/>
+
+<!-- fixed action bar -->
+<rect y="796" width="1280" height="64" fill="#181b22"/><rect y="796" width="1280" height="1" fill="#2a2e38"/>
+<text x="344" y="833" class="c">Installed v0.9.3 · you are up to date</text>
+<rect x="940" y="811" width="100" height="34" rx="6" fill="none" stroke="#333846"/><text x="990" y="833" text-anchor="middle">Discard</text>
+<rect x="1052" y="811" width="108" height="34" rx="6" fill="#6dbbff"/><text x="1106" y="833" text-anchor="middle" class="on">Save changes</text>
+</svg>

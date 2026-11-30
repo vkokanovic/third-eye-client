@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter,'Segoe UI',system-ui,sans-serif">
+<style>
+text{fill:#e8eaf0;font-size:13px}
+.h1{font-size:20px;font-weight:700}
+.h2{font-size:14px;font-weight:600}
+.l{font-size:12px;fill:#9aa1b2}
+.c{font-size:11px;fill:#6f7687}
+.k{font-size:10px;font-weight:700;letter-spacing:1px;fill:#9aa1b2}
+.card{fill:#1a1d25;stroke:#2a2e38}
+.on{fill:#0b1220;font-weight:600}
+.s{fill:#c7ccd6}
+</style>
+<rect width="1280" height="800" fill="#12141a"/>
+
+<!-- top bar -->
+<rect width="1280" height="52" fill="#181b22"/><rect y="51" width="1280" height="1" fill="#2a2e38"/>
+<g transform="translate(16,10)">
+<path transform="translate(9,0)" d="M14 0v7a7 7 0 1 1-7-7z" fill="#6dbbff"/>
+<path transform="translate(0,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#c87dfa"/>
+<path transform="translate(17,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#ff4d6d"/>
+</g>
+<text x="62" y="31" class="h2">Devices</text>
+<rect x="1192" y="10" width="32" height="32" rx="6" fill="#23262f"/>
+<g fill="#c7ccd6"><rect x="1201" y="19" width="6" height="6" rx="1"/><rect x="1210" y="19" width="6" height="6" rx="1"/><rect x="1201" y="28" width="6" height="6" rx="1"/><rect x="1210" y="28" width="6" height="6" rx="1"/></g>
+<circle cx="1248" cy="26" r="15.5" fill="#1d3044" stroke="#6dbbff"/><text x="1248" y="31" text-anchor="middle" font-weight="700">V</text>
+
+<!-- header -->
+<text x="120" y="100" class="h1">Devices</text>
+<text x="120" y="124" class="l">Registered ROVs and other devices on your third-eye account.</text>
+<text x="120" y="142" class="c">Refreshing needs internet. Your active device and its cached settings keep working offshore.</text>
+<rect x="936" y="84" width="96" height="34" rx="6" fill="none" stroke="#333846"/><text x="984" y="106" text-anchor="middle">↻ Refresh</text>
+<rect x="1044" y="84" width="116" height="34" rx="6" fill="#6dbbff"/><text x="1102" y="106" text-anchor="middle" class="on">+ Add Device</text>
+
+<!-- table -->
+<rect class="card" x="120" y="164" width="1040" height="268" rx="10"/>
+<text x="144" y="191" class="k">NAME</text><text x="424" y="191" class="k">CATEGORY</text><text x="574" y="191" class="k">TYPE</text><text x="764" y="191" class="k">CREATED</text><text x="914" y="191" class="k">SYNC</text><text x="1044" y="191" class="k">STATUS</text>
+<rect x="120" y="204" width="1040" height="1" fill="#2a2e38"/>
+
+<rect x="121" y="205" width="1038" height="56" fill="#1f2330"/><rect x="121" y="205" width="3" height="56" fill="#c87dfa"/>
+<text x="144" y="238" font-weight="600">Lumbarda</text><text x="424" y="238" class="s">ROV</text><text x="574" y="238" class="s">ChasingM2S</text><text x="764" y="238" class="s">12 Mar 2026</text>
+<circle cx="919" cy="234" r="4" fill="#3ddc97"/><text x="930" y="238" class="s">Synced</text>
+<rect x="1044" y="223" width="62" height="20" rx="10" fill="#2c2140" stroke="#c87dfa"/><text x="1075" y="237" text-anchor="middle" style="fill:#c87dfa;font-size:10px;font-weight:700;letter-spacing:1px">ACTIVE</text>
+<rect x="120" y="261" width="1040" height="1" fill="#2a2e38"/>
+
+<text x="144" y="295" font-weight="600">Korčula North</text><text x="424" y="295" class="s">ROV</text><text x="574" y="295" class="s">ChasingM2S</text><text x="764" y="295" class="s">3 Jun 2026</text>
+<circle cx="919" cy="291" r="4" fill="#3ddc97"/><text x="930" y="295" class="s">Synced</text>
+<rect x="120" y="318" width="1040" height="1" fill="#2a2e38"/>
+
+<text x="144" y="352" font-weight="600">Harbour test rig</text><text x="424" y="352" class="s">ROV</text><text x="574" y="352" class="s">ChasingM2S</text><text x="764" y="352" class="s">19 Aug 2026</text>
+<circle cx="919" cy="348" r="4" fill="#6dbbff"/><text x="930" y="352" class="s">Pending upload</text>
+<rect x="120" y="375" width="1040" height="1" fill="#2a2e38"/>
+
+<text x="144" y="409" font-weight="600">Spare unit</text><text x="424" y="409" class="s">ROV</text><text x="574" y="409" class="s">ChasingM2S</text><text x="764" y="409" class="s">2 Nov 2026</text>
+<circle cx="919" cy="405" r="4" fill="#ff4d6d"/><text x="930" y="409" class="s">Sync failed</text>
+
+<text x="120" y="458" class="c">4 devices · last refreshed 2 minutes ago</text>
+
+<!-- legend -->
+<rect class="card" x="120" y="700" width="1040" height="56" rx="10"/>
+<text x="144" y="733" class="k">COLOUR ROLES</text>
+<circle cx="290" cy="729" r="6" fill="#6dbbff"/><text x="304" y="733" class="l">Blue: primary actions, focus, in progress</text>
+<circle cx="580" cy="729" r="6" fill="#c87dfa"/><text x="594" y="733" class="l">Purple: selected and active</text>
+<circle cx="810" cy="729" r="6" fill="#ff4d6d"/><text x="824" y="733" class="l">Pink: live, recording, delete, errors</text>
+</svg>

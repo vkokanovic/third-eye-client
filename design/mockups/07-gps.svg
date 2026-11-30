@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="Inter,'Segoe UI',system-ui,sans-serif">
+<style>
+text{fill:#e8eaf0;font-size:13px}
+.h1{font-size:20px;font-weight:700}
+.h2{font-size:14px;font-weight:600}
+.l{font-size:12px;fill:#9aa1b2}
+.c{font-size:11px;fill:#6f7687}
+.k{font-size:10px;font-weight:700;letter-spacing:1px;fill:#9aa1b2}
+.p{fill:#5d6474}
+.card{fill:#1a1d25;stroke:#2a2e38}
+.in{fill:#12141a;stroke:#333846}
+.on{fill:#0b1220;font-weight:600}
+</style>
+<rect width="1280" height="800" fill="#12141a"/>
+
+<!-- top bar -->
+<rect width="1280" height="52" fill="#181b22"/><rect y="51" width="1280" height="1" fill="#2a2e38"/>
+<g transform="translate(16,10)">
+<path transform="translate(9,0)" d="M14 0v7a7 7 0 1 1-7-7z" fill="#6dbbff"/>
+<path transform="translate(0,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#c87dfa"/>
+<path transform="translate(17,16)" d="M0 0h7a7 7 0 1 1-7 7z" fill="#ff4d6d"/>
+</g>
+<text x="62" y="31" class="h2">GPS</text>
+<rect x="1192" y="10" width="32" height="32" rx="6" fill="#23262f"/>
+<g fill="#c7ccd6"><rect x="1201" y="19" width="6" height="6" rx="1"/><rect x="1210" y="19" width="6" height="6" rx="1"/><rect x="1201" y="28" width="6" height="6" rx="1"/><rect x="1210" y="28" width="6" height="6" rx="1"/></g>
+<circle cx="1248" cy="26" r="15.5" fill="#1d3044" stroke="#6dbbff"/><text x="1248" y="31" text-anchor="middle" font-weight="700">V</text>
+
+<!-- header -->
+<text x="200" y="100" class="h1">GPS</text>
+<text x="200" y="124" class="l">Receive GPS data from a phone app via Bluetooth, TCP listen, or by connecting to a server.</text>
+<rect x="968" y="82" width="112" height="26" rx="13" fill="#1d2a26" stroke="#3ddc97"/><circle cx="986" cy="95" r="4" fill="#3ddc97"/><text x="998" y="99" style="fill:#3ddc97;font-size:11px;font-weight:600">Fix · 9 sats</text>
+
+<!-- Source -->
+<rect class="card" x="200" y="146" width="880" height="110" rx="10"/>
+<text x="220" y="172" class="h2">Source</text>
+<text x="220" y="196" class="l">GPS protocol</text>
+<rect class="in" x="220" y="204" width="198" height="34" rx="6"/><rect x="222" y="206" width="97" height="30" rx="5" fill="#6dbbff"/>
+<text x="270" y="226" text-anchor="middle" class="on">NMEA</text><text x="368" y="226" text-anchor="middle" class="l">TAIP</text>
+<text x="434" y="196" class="l">Connection mode</text>
+<rect class="in" x="434" y="204" width="626" height="34" rx="6"/><rect x="436" y="206" width="206" height="30" rx="5" fill="#6dbbff"/>
+<text x="539" y="226" text-anchor="middle" class="on">TCP Listen</text><text x="747" y="226" text-anchor="middle" class="l">Connect to TCP Server</text><text x="955" y="226" text-anchor="middle" class="l">Bluetooth</text>
+
+<!-- Connection -->
+<rect class="card" x="200" y="268" width="880" height="176" rx="10"/>
+<text x="220" y="294" class="h2">TCP Listen</text>
+<text x="220" y="314" class="c">The laptop listens for incoming NMEA connections from a phone GPS app (e.g. GPS2IP, GPSd Forwarder).</text>
+<text x="220" y="330" class="c">Configure the app to connect to the address and port shown below.</text>
+<text x="220" y="358" class="l">Listen address <tspan class="c">auto-detected, editable</tspan></text>
+<rect class="in" x="220" y="366" width="412" height="34" rx="6"/><text x="230" y="388">192.168.43.5</text>
+<text x="648" y="358" class="l">Listen port</text>
+<rect class="in" x="648" y="366" width="198" height="34" rx="6"/><text x="658" y="388">11123</text>
+<text x="862" y="358" class="l">Stale fix timeout (min)</text>
+<rect class="in" x="862" y="366" width="198" height="34" rx="6"/><text x="872" y="388">10</text>
+<text x="220" y="424" class="c">Only the fields for the selected connection mode are shown.</text>
+
+<!-- Status -->
+<rect class="card" x="200" y="456" width="880" height="96" rx="10"/>
+<text x="220" y="482" class="h2">Status</text>
+<text x="220" y="508" class="k">POSITION</text><text x="220" y="530" font-weight="700">42.9231 N  17.1702 E</text>
+<text x="505" y="508" class="k">LAST FIX</text><text x="505" y="530" font-weight="700">2 s ago</text>
+<text x="790" y="508" class="k">CLIENT</text><text x="790" y="530" font-weight="700">192.168.43.1 connected</text>
+
+<!-- fixed action bar -->
+<rect y="736" width="1280" height="64" fill="#181b22"/><rect y="736" width="1280" height="1" fill="#2a2e38"/>
+<rect x="858" y="751" width="100" height="34" rx="6" fill="none" stroke="#ff4d6d"/><text x="908" y="773" text-anchor="middle" style="fill:#ff4d6d">Stop GPS</text>
+<rect x="970" y="751" width="110" height="34" rx="6" fill="#6dbbff" fill-opacity=".4"/><text x="1025" y="773" text-anchor="middle" class="on">Start GPS</text>
+</svg>
